@@ -49,10 +49,11 @@ class Small_Ball:
         self.y = 599
         self.speed = random.randrange(1, 10)
     def draw(self):
-        self.image.clip_draw(0,0,100,100,self.x,self.y)
+        self.image.clip_draw(0,0,23,23,self.x,self.y)
     def update(self):
         self.y -= self.speed
-
+        if (self.y < 60):
+            self.y = 60
 
 
 def handle_events():
@@ -79,7 +80,7 @@ def reset_world():
     team = [Boy() for i in range(11)]
     world += team
 
-    ball = [Big_Ball() for i in range(21)]
+    ball = [Small_Ball() for i in range(21)]
     world += ball
 
 
