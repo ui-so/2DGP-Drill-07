@@ -31,9 +31,9 @@ class Boy:
 class Big_Ball:
     def __init__(self):
         self.image = load_image('ball41x41.png')
-        self.x = random.randrange(100,700)
+        self.x = random.randrange(50,750)
         self.y = 599
-        self.speed = random.randrange(1, 10)
+        self.speed = random.randrange(3, 15)
     def draw(self):
         self.image.clip_draw(0,0,43,43,self.x,self.y)
     def update(self):
@@ -45,9 +45,9 @@ class Big_Ball:
 class Small_Ball:
     def __init__(self):
         self.image = load_image('ball21x21.png')
-        self.x = random.randrange(100,700)
+        self.x = random.randrange(50,750)
         self.y = 599
-        self.speed = random.randrange(1, 10)
+        self.speed = random.randrange(3, 15)
     def draw(self):
         self.image.clip_draw(0,0,23,23,self.x,self.y)
     def update(self):
@@ -80,9 +80,10 @@ def reset_world():
     team = [Boy() for i in range(11)]
     world += team
 
-    ball = [Small_Ball() for i in range(21)]
+    ball = [Big_Ball() for i in range(11)]
     world += ball
-
+    ball = [Small_Ball() for i in range(11)]
+    world += ball
 
 
 # 게임 로직
