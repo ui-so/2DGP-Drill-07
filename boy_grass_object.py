@@ -35,9 +35,12 @@ class Big_Ball:
         self.y = 599
         self.speed = random.randrange(1, 10)
     def draw(self):
-        self.image.clip_draw(0,0,100,100,self.x,self.y)
+        self.image.clip_draw(0,0,43,43,self.x,self.y)
     def update(self):
         self.y -= self.speed
+        if (self.y < 70):
+            self.y = 70
+
 
 class Small_Ball:
     def __init__(self):
