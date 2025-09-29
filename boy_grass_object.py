@@ -80,7 +80,7 @@ def reset_world():
     team = [Boy() for i in range(11)]
     world += team
 
-    random_num = random.randint(1,20)
+    random_num = random.randint(1,19)
     ball = [Big_Ball() for i in range(random_num)]
     world += ball
     ball = [Small_Ball() for i in range(20 - random_num)]
