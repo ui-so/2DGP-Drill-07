@@ -28,6 +28,13 @@ class Boy:
         self.frame = (self.frame +1) % 8
 
 
+class Ball:
+    def __init__(self):
+        pass
+    def draw(self):
+        pass
+    def update(self):
+        pass
 
 def handle_events():
     global running
@@ -52,6 +59,9 @@ def reset_world():
 
     team = [Boy() for i in range(11)]
     world += team
+
+    ball = [Ball() for i in range(21)]
+    world += ball
 
 
 
