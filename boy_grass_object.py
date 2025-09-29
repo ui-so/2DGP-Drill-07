@@ -28,13 +28,27 @@ class Boy:
         self.frame = (self.frame +1) % 8
 
 
-class Ball:
+class Big_Ball:
     def __init__(self):
-        pass
+        self.image = load_image('ball41x41.png')
+        self.x = random.randrange(100,700)
+        self.y = 599
     def draw(self):
-        pass
+        self.image.clip_draw(0,0,100,100,self.x,self.y)
     def update(self):
         pass
+
+class Small_Ball:
+    def __init__(self):
+        self.image = load_image('ball21x21.png')
+        self.x = random.randrange(100,700)
+        self.y = 599
+    def draw(self):
+        self.image.clip_draw(0,0,100,100,self.x,self.y)
+    def update(self):
+        pass
+
+
 
 def handle_events():
     global running
@@ -60,7 +74,7 @@ def reset_world():
     team = [Boy() for i in range(11)]
     world += team
 
-    ball = [Ball() for i in range(21)]
+    ball = [Big_Ball() for i in range(21)]
     world += ball
 
 
