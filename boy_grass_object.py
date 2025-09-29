@@ -33,20 +33,22 @@ class Big_Ball:
         self.image = load_image('ball41x41.png')
         self.x = random.randrange(100,700)
         self.y = 599
+        self.speed = random.randrange(1, 10)
     def draw(self):
         self.image.clip_draw(0,0,100,100,self.x,self.y)
     def update(self):
-        pass
+        self.y -= self.speed
 
 class Small_Ball:
     def __init__(self):
         self.image = load_image('ball21x21.png')
         self.x = random.randrange(100,700)
         self.y = 599
+        self.speed = random.randrange(1, 10)
     def draw(self):
         self.image.clip_draw(0,0,100,100,self.x,self.y)
     def update(self):
-        pass
+        self.y -= self.speed
 
 
 
